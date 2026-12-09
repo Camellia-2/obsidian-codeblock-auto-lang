@@ -26,9 +26,11 @@ Plain JavaScript — no build step, no network access, everything runs locally.
 
 **Manual**
 
-1. Download this repository and copy the folder into your vault at `.obsidian/plugins/codeblock-auto-lang/`
-2. Fully quit Obsidian (including the tray icon) and open it again
-3. Settings → Community plugins → Installed plugins → enable **Codeblock Auto Lang**
+1. Download `codeblock-auto-lang-1.0.2.zip` from the [latest release](../../releases) and unzip it
+2. Move the unzipped folder `codeblock-auto-lang` into your vault at `.obsidian/plugins/`
+   — **keep the folder name exactly `codeblock-auto-lang`**, the folder name must match the plugin id or Obsidian will not load it
+3. Fully quit Obsidian (including the tray icon) and open it again
+4. Settings → Community plugins → Installed plugins → enable **Obsidian Codeblock Auto Lang**
 
 **BRAT**
 
@@ -106,8 +108,9 @@ score. Adding keywords or adjusting weights is straightforward — PRs welcome.
 
 自动识别笔记里**没写语言**的代码块，补上 `shell` / `python` / `c` 等标记。纯 JavaScript，无需编译、不联网。
 
-**安装**：把 `codeblock-auto-lang` 文件夹放进笔记库的 `.obsidian/plugins/` 下（文件夹名必须是
-`codeblock-auto-lang`），完全退出 Obsidian 后重新打开，再到 设置 → 第三方插件 → 已安装插件 里启用。
+**安装**：在 [Releases](../../releases) 下载 `codeblock-auto-lang-1.0.2.zip` 并解压，把解出的 `codeblock-auto-lang`
+文件夹放进笔记库的 `.obsidian/plugins/` 下（**文件夹名必须原样叫 `codeblock-auto-lang`，改名后 Obsidian 认不出来**），
+完全退出 Obsidian 后重新打开，再到 设置 → 第三方插件 → 已安装插件 里启用。
 
 **用法**：按快捷键执行「识别当前笔记的代码块语言」，就会扫描当前笔记并补标记；
 另有「识别整个库」「把选中内容包成代码块」「识别选中范围内的代码块」「撤销上一次识别」四条命令。
