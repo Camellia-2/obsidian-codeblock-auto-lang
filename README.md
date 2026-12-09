@@ -1,3 +1,5 @@
+<p align="center"><img src="icon.png" width="96" height="96" alt="Obsidian Codeblock Auto Lang"></p>
+
 # Obsidian Codeblock Auto Lang
 
 An Obsidian plugin that **auto-detects the language of unlabeled code blocks** and fills in the fence tag
@@ -8,6 +10,7 @@ Plain JavaScript — no build step, no network access, everything runs locally.
 - Author: **Camellia**
 - License: MIT
 - Version: 1.0.2
+- Unofficial community plugin — not affiliated with or endorsed by Obsidian
 
 > 中文说明见下方 [中文](#中文说明)。
 
