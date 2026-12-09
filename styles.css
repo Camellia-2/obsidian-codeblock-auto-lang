@@ -1,0 +1,8 @@
+/* 代码块语言自动识别 - 样式 */
+/* 主要用于设置面板的小提示文本 */
+
+.codeblock-auto-lang-tip {
+  color: var(--text-muted);
+  font-size: 0.9em;
+  margin-top: 8px;
+}

@@ -1,0 +1,10 @@
+{
+  "id": "codeblock-auto-lang",
+  "name": "Obsidian Codeblock Auto Lang",
+  "version": "1.0.2",
+  "minAppVersion": "1.0.0",
+  "description": "Automatically tag unlabeled code blocks with their language.",
+  "author": "Camellia",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
